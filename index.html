@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sebin George | Data Science &amp; GIS Portfolio</title>
+  <meta name="description" content="Sebin George: data science, GIS and remote sensing, machine learning and full-stack projects.">
+  <meta property="og:title" content="Sebin George | Data Science &amp; GIS Portfolio">
+  <meta property="og:description" content="Satellite data, spatial analysis, machine learning and the apps around them.">
+  <meta property="og:image" content="https://github.com/sebin-droid.png">
+  <link rel="icon" href="https://github.com/sebin-droid.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <img class="avatar" src="https://github.com/sebin-droid.png" alt="Photo of Sebin George" width="112" height="112">
+      <div>
+        <h1>Sebin George</h1>
+        <p class="headline">Data Science · GIS &amp; Remote Sensing · Machine Learning · Full-stack</p>
+        <p class="meta">MSc Data Science with Geoinformatics, Digital University Kerala</p>
+        <p class="about">I turn satellite imagery and spatial data into answers: where a city lost its green cover,
+          where floods will reach, which craters may hold ice. I also build the parts around the analysis:
+          data pipelines, APIs, databases and web maps.</p>
+        <p class="actions">
+          <a class="btn" href="https://github.com/sebin-droid">GitHub profile</a>
+          <a class="btn ghost" href="#projects">See projects</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Geospatial &amp; Remote Sensing</h3>
+          <ul class="chips">
+            <li>Google Earth Engine</li><li>Landsat</li><li>Sentinel-1 / 2</li><li>Chandrayaan-2 DFSAR</li>
+            <li>Hyperspectral (EMIT, EnMAP)</li><li>QGIS</li><li>PostGIS</li><li>pgRouting</li>
+            <li>GeoServer</li><li>Apache Sedona</li><li>H3</li><li>Leaflet</li><li>rasterio</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Data Science &amp; ML</h3>
+          <ul class="chips">
+            <li>Python</li><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>PyTorch</li>
+            <li>CNN / U-Net</li><li>BERT / NLP</li><li>SHAP</li><li>Spark</li><li>Hotspot analysis</li>
+            <li>LLM apps</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Engineering</h3>
+          <ul class="chips">
+            <li>FastAPI</li><li>PostgreSQL</li><li>Kafka</li><li>Airflow</li><li>Docker</li>
+            <li>Streamlit</li><li>Node.js / Express</li><li>Next.js</li><li>TypeScript</li>
+            <li>Prisma</li><li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Featured projects</h2>
+      <div class="grid">
+
+        <article class="project featured">
+          <p class="kicker">Remote sensing · ML · Spatial big data</p>
+          <h3>Urban Expansion and Green Loss, Thiruvananthapuram (2000–2025)</h3>
+          <p>Measured how much green cover the city's 101 wards lost to urban growth over 25 years,
+            where it happened and what made it more likely.</p>
+          <ul class="results">
+            <li>Built-up land grew from 15.6% to 22.9%; 12.2 km² of green land became built-up.</li>
+            <li>Land that turned built-up warmed about 1.6 °C more than land that stayed green.</li>
+            <li>Ranked wards for priority action with hotspot (Gi*) and association-rule analysis.</li>
+          </ul>
+          <ul class="chips small">
+            <li>Earth Engine</li><li>Random Forest</li><li>Apache Sedona</li><li>PostGIS</li><li>Streamlit</li>
+          </ul>
+          <p class="links"><a href="https://github.com/sebin-droid/urban-expansion-green-loss-tvm">Code</a></p>
+        </article>
+
+        <article class="project featured">
+          <p class="kicker">GIS · ML · Full-stack web app</p>
+          <h3>Ernakulam Flood Risk Web GIS</h3>
+          <p>Predicts flood-prone areas from satellite data and runs a web app where residents report
+            flooding from their phones and an administrator verifies the reports.</p>
+          <ul class="results">
+            <li>Random Forest ROC-AUC 0.991 against 0.877 for the classic weighted-overlay method.</li>
+            <li>Tested on unseen flood years (2018, 2019, 2024): ROC-AUC stays 0.990–0.996.</li>
+            <li>90,100 people live where flood probability exceeds 0.6; safe routes to shelters with pgRouting.</li>
+          </ul>
+          <ul class="chips small">
+            <li>Sentinel-1</li><li>XGBoost</li><li>PyTorch</li><li>PostGIS</li><li>GeoServer</li><li>FastAPI</li><li>Leaflet</li>
+          </ul>
+          <p class="links"><a href="https://github.com/sebin-droid/ernakulam-flood-webgis">Code</a></p>
+        </article>
+
+        <article class="project featured">
+          <p class="kicker">Planetary radar · Remote sensing</p>
+          <h3>Subsurface Ice at the Lunar South Pole</h3>
+          <p>Searched for radar signs of water ice in four south-polar craters using real Chandrayaan-2
+            DFSAR L-band data at 20 m resolution.</p>
+          <ul class="results">
+            <li>Processed 7.74 million pixels into 51 radar and physical parameters per pixel.</li>
+            <li>Shackleton shows a 3.2× rise in high-CPR pixels inside its rim: the only strong ice signal.</li>
+            <li>Corrected a sublimation-lifetime formula from the reference method.</li>
+          </ul>
+          <ul class="chips small">
+            <li>Python</li><li>rasterio</li><li>NumPy</li><li>SciPy</li><li>SAR polarimetry</li>
+          </ul>
+          <p class="links"><a href="https://github.com/sebin-droid/lunar-south-pole-ice">Code</a></p>
+        </article>
+
+        <article class="project featured">
+          <p class="kicker">Team project (5) · Smart India Hackathon 2026</p>
+          <h3>WeatherGPT</h3>
+          <p>A conversational weather assistant for the Ministry of Earth Sciences problem statement.
+            People ask in plain language, by text or voice, and get answers on a map.</p>
+          <ul class="results">
+            <li>LLM pipeline over live weather APIs, with alerts for cyclones, heavy rain and heatwaves.</li>
+            <li>Answers in 13 Indian languages, with speech input and read-aloud output.</li>
+          </ul>
+          <ul class="chips small">
+            <li>Python</li><li>LLM</li><li>React</li><li>GIS maps</li><li>Docker</li>
+          </ul>
+          <p class="links"><a href="https://github.com/sebin-droid/weather_gpt">Code</a></p>
+        </article>
+
+        <article class="project featured">
+          <p class="kicker">Team project · Deep learning · Hyperspectral</p>
+          <h3>Urban Heat from Hyperspectral and Thermal Data</h3>
+          <p>A Python package that learns which surface materials make parts of a city hot, and estimates how
+            much greening, cool roofs or less paving would cool them.</p>
+          <ul class="results">
+            <li>422 hyperspectral + Landsat pairs from EMIT, EnMAP and Hyperion in 281 locations.</li>
+            <li>Split by location, so test cities are never seen in training.</li>
+          </ul>
+          <ul class="chips small">
+            <li>PyTorch</li><li>EMIT</li><li>EnMAP</li><li>Landsat LST</li><li>pytest</li>
+          </ul>
+          <p class="links"><a href="https://github.com/sebin-droid/Hyperspectral-and-Thermal">Code</a></p>
+        </article>
+
+        <article class="project featured">
+          <p class="kicker">Team project · Data engineering</p>
+          <h3>Real-Time Financial Fraud Detection</h3>
+          <p>A streaming platform that scores payment transactions for fraud as they arrive.
+            I built the serving layer: the API, the database access and the live dashboard.</p>
+          <ul class="results">
+            <li>6.36 million PaySim transactions streamed through Kafka.</li>
+            <li>Serving layer with FastAPI and PostgreSQL, orchestrated with Airflow and Docker Compose.</li>
+          </ul>
+          <ul class="chips small">
+            <li>Kafka</li><li>Spark</li><li>FastAPI</li><li>PostgreSQL</li><li>Airflow</li><li>Docker</li>
+          </ul>
+          <p class="links"><a href="https://github.com/sebin-droid/Real-Time-Financial-Fraud-Detection">Code</a></p>
+        </article>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="more-title">
+      <h2 id="more-title">More projects</h2>
+      <ul class="more">
+        <li>
+          <a href="https://github.com/sebin-droid/dace">Street Vendor Management Platform</a>
+          <span>Licensing, markets, map-based discovery and analytics for a municipality. Next.js, TypeScript, Prisma, PostgreSQL.</span>
+        </li>
+        <li>
+          <a href="https://github.com/sebin-droid/property-chatbot">Property Chatbot</a>
+          <span>Real-estate assistant that matches buyers to listings and collects leads, on a local LLM. Node.js, Ollama.</span>
+        </li>
+        <li>
+          <a href="https://github.com/sebin-droid/Mental-Health-Status-Classification-from-Social-Media-Text">Mental Health Classification from Social Media Text</a>
+          <span>Team project. I built the TF-IDF + SVM baseline and the fine-tuned BERT model: 85.7% accuracy against 82.2%.
+            <a href="https://mental-health-status-classification-from-social-media-text-8cs.streamlit.app/">Live app</a></span>
+        </li>
+        <li>
+          <a href="https://github.com/sebin-droid/predictive-project-grp-2">Spoken Language Identification</a>
+          <span>Team project. Audio features (MFCC, pitch, formants) and ML models for five languages.
+            <a href="https://predictive-project-grp-2-4qim8cuvksfzxdc7hsmj9h.streamlit.app/">Live app</a></span>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact-title" class="contact">
+      <h2 id="contact-title">Contact</h2>
+      <p>All code is on GitHub: <a href="https://github.com/sebin-droid">github.com/sebin-droid</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">© 2026 Sebin George</footer>
+</body>
+</html>
